@@ -1,0 +1,7 @@
+
+backend/target/
+
+frontend/.env.production
+
+frontend/bi-frontend.zip
+frontend/dist.zip
